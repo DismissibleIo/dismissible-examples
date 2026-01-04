@@ -1,0 +1,11 @@
+{
+  "name": "aio-nestjs-dismissible",
+  "version": "1.0.0",
+  "description": "A custom NestJS app with Dismissible API",
+  "author": "",
+  "private": true,
+  "license": "MIT",
+  "dependencies": {
+    "@dismissible/nestjs-api": "2.0.1"
+  }
+}

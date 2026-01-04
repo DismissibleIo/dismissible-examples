@@ -1,0 +1,51 @@
+{
+  "name": "aio-nestjs-dismissible",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apis/aio-nestjs-dismissible/src",
+  "projectType": "application",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "dependsOn": ["^build"],
+      "options": {
+        "outputPath": "dist/apis/aio-nestjs-dismissible",
+        "main": "apis/aio-nestjs-dismissible/src/main.ts",
+        "tsConfig": "apis/aio-nestjs-dismissible/tsconfig.app.json",
+        "assets": [
+          {
+            "input": "apis/aio-nestjs-dismissible/config",
+            "glob": "**/*.yaml",
+            "output": "config"
+          }
+        ],
+        "generatePackageJson": true
+      }
+    },
+    "serve": {
+      "executor": "@nx/js:node",
+      "options": {
+        "buildTarget": "aio-nestjs-dismissible:build",
+        "runBuildTargetDependencies": true,
+        "watch": true
+      },
+      "configurations": {
+        "production": {
+          "buildTarget": "aio-nestjs-dismissible:build:production"
+        },
+        "development": {
+          "buildTarget": "aio-nestjs-dismissible:build"
+        }
+      },
+      "defaultConfiguration": "development"
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["apis/aio-nestjs-dismissible/**/*.ts"]
+      }
+    }
+  }
+}
