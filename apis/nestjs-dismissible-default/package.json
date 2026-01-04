@@ -1,0 +1,17 @@
+{
+  "name": "nestjs-dismissible-default",
+  "version": "1.0.0",
+  "description": "A custom NestJS app with Dismissible default configuration",
+  "author": "",
+  "private": true,
+  "license": "MIT",
+  "dependencies": {
+    "@nestjs/common": "^11.1.11",
+    "@nestjs/core": "^11.1.11",
+    "@nestjs/platform-fastify": "^11.1.11",
+    "@dismissible/nestjs-core": "2.0.1",
+    "@dismissible/nestjs-storage": "2.0.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
+  }
+}
