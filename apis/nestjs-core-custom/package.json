@@ -1,0 +1,24 @@
+{
+  "name": "nestjs-core-custom",
+  "version": "1.0.0",
+  "description": "A custom NestJS app with Dismissible default configuration",
+  "author": "",
+  "private": true,
+  "license": "MIT",
+  "devDependencies": {
+    "pino-pretty": "*"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.1.11",
+    "@nestjs/core": "^11.1.11",
+    "@nestjs/platform-fastify": "^11.1.11",
+    "@dismissible/nestjs-core": "2.0.2",
+    "@dismissible/nestjs-storage": "2.0.2",
+    "@dismissible/nestjs-logger": "2.0.2",
+    "@dismissible/nestjs-request": "2.0.2",
+    "nestjs-pino": "*",
+    "pino-http": "*",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
+  }
+}

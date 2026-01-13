@@ -1,7 +1,7 @@
 {
-  "name": "aio-nestjs-dismissible",
+  "name": "nestjs-api-default",
   "$schema": "../../node_modules/nx/schemas/project-schema.json",
-  "sourceRoot": "apis/aio-nestjs-dismissible/src",
+  "sourceRoot": "apis/nestjs-api-default/src",
   "projectType": "application",
   "tags": [],
   "targets": {
@@ -10,12 +10,12 @@
       "outputs": ["{options.outputPath}"],
       "dependsOn": ["^build"],
       "options": {
-        "outputPath": "dist/apis/aio-nestjs-dismissible",
-        "main": "apis/aio-nestjs-dismissible/src/main.ts",
-        "tsConfig": "apis/aio-nestjs-dismissible/tsconfig.app.json",
+        "outputPath": "dist/apis/nestjs-api-default",
+        "main": "apis/nestjs-api-default/src/main.ts",
+        "tsConfig": "apis/nestjs-api-default/tsconfig.app.json",
         "assets": [
           {
-            "input": "apis/aio-nestjs-dismissible/config",
+            "input": "apis/nestjs-api-default/config",
             "glob": "**/*.yaml",
             "output": "config"
           }
@@ -26,16 +26,16 @@
     "serve": {
       "executor": "@nx/js:node",
       "options": {
-        "buildTarget": "aio-nestjs-dismissible:build",
+        "buildTarget": "nestjs-api-default:build",
         "runBuildTargetDependencies": true,
         "watch": true
       },
       "configurations": {
         "production": {
-          "buildTarget": "aio-nestjs-dismissible:build:production"
+          "buildTarget": "nestjs-api-default:build:production"
         },
         "development": {
-          "buildTarget": "aio-nestjs-dismissible:build"
+          "buildTarget": "nestjs-api-default:build"
         }
       },
       "defaultConfiguration": "development"
@@ -44,7 +44,7 @@
       "executor": "@nx/eslint:lint",
       "outputs": ["{options.outputFile}"],
       "options": {
-        "lintFilePatterns": ["apis/aio-nestjs-dismissible/**/*.ts"]
+        "lintFilePatterns": ["apis/nestjs-api-default/**/*.ts"]
       }
     }
   }

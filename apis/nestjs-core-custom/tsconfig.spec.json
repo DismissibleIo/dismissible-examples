@@ -1,7 +1,7 @@
 {
   "extends": "./tsconfig.app.json",
   "compilerOptions": {
-    "outDir": "../../dist/apis/nestjs-dismissible-default",
+    "outDir": "../../dist/apis/nestjs-core-custom",
     "module": "commonjs",
     "types": ["jest", "node"],
     "esModuleInterop": true

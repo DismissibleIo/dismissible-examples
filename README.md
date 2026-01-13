@@ -24,16 +24,16 @@ This repository contains custom examples demonstrating different ways to use [di
 
 The `apis` folder contains two NestJS examples:
 
-**All-in-One Implementation** (`apis/aio-nestjs-dismissible`):
+**All-in-One Implementation** (`apis/nestjs-api-default`):
 
 ```bash
-npm run serve:aio-nestjs-dismissible
+npm run serve:nestjs-api-default
 ```
 
-**Default Module Implementation** (`apis/nestjs-dismissible-default`):
+**Default Module Implementation** (`apis/nestjs-core-default`):
 
 ```bash
-npm run serve:nestjs-dismissible-default
+npm run serve:nestjs-core-default
 ```
 
 ### Docker Example

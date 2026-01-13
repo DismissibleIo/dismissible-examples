@@ -1,7 +1,7 @@
 {
-  "name": "nestjs-dismissible-default",
+  "name": "nestjs-core-custom",
   "$schema": "../../node_modules/nx/schemas/project-schema.json",
-  "sourceRoot": "apis/nestjs-dismissible-default/src",
+  "sourceRoot": "apis/nestjs-core-custom/src",
   "projectType": "application",
   "tags": [],
   "targets": {
@@ -9,23 +9,23 @@
       "executor": "@nx/js:tsc",
       "outputs": ["{options.outputPath}"],
       "options": {
-        "outputPath": "dist/apis/nestjs-dismissible-default",
-        "main": "apis/nestjs-dismissible-default/src/main.ts",
-        "tsConfig": "apis/nestjs-dismissible-default/tsconfig.app.json",
-        "assets": ["apis/nestjs-dismissible-default/src/assets"]
+        "outputPath": "dist/apis/nestjs-core-custom",
+        "main": "apis/nestjs-core-custom/src/main.ts",
+        "tsConfig": "apis/nestjs-core-custom/tsconfig.app.json",
+        "assets": ["apis/nestjs-core-custom/src/assets"]
       }
     },
     "serve": {
       "executor": "@nx/js:node",
       "options": {
-        "buildTarget": "nestjs-dismissible-default:build"
+        "buildTarget": "nestjs-core-custom:build"
       },
       "configurations": {
         "production": {
-          "buildTarget": "nestjs-dismissible-default:build:production"
+          "buildTarget": "nestjs-core-custom:build:production"
         },
         "development": {
-          "buildTarget": "nestjs-dismissible-default:build"
+          "buildTarget": "nestjs-core-custom:build"
         }
       },
       "defaultConfiguration": "development"
@@ -34,14 +34,14 @@
       "executor": "@nx/eslint:lint",
       "outputs": ["{options.outputFile}"],
       "options": {
-        "lintFilePatterns": ["apis/nestjs-dismissible-default/**/*.ts"]
+        "lintFilePatterns": ["apis/nestjs-core-custom/**/*.ts"]
       }
     },
     "test": {
       "executor": "@nx/jest:jest",
       "outputs": ["{workspaceRoot}/coverage/{projectRoot}"],
       "options": {
-        "jestConfig": "apis/nestjs-dismissible-default/jest.config.ts",
+        "jestConfig": "apis/nestjs-core-custom/jest.config.ts",
         "passWithNoTests": true
       },
       "configurations": {

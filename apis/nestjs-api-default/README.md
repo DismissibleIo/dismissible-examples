@@ -15,7 +15,7 @@ This starter kit comes fully configured out of the box with:
 All configuration is managed through environment files located in:
 
 ```
-apis/aio-nestjs-dismissible/config/.env.yaml
+apis/nestjs-api-default/config/.env.yaml
 ```
 
 You can customize the following settings:

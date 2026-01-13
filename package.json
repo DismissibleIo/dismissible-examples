@@ -14,8 +14,9 @@
     "lint:fix": "nx run-many --target=lint --all --fix",
     "prettier": "prettier --check \"**/*.{ts,tsx,js,jsx,json,md,yml,yaml,mjs}\"",
     "prettier:fix": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md,yml,yaml,mjs}\"",
-    "serve:nestjs-dismissible-default": "nx serve nestjs-dismissible-default",
-    "serve:aio-nestjs-dismissible": "nx serve aio-nestjs-dismissible",
+    "serve:nestjs-core-default": "nx serve nestjs-core-default",
+    "serve:nestjs-core-custom": "nx serve nestjs-core-custom",
+    "serve:nestjs-api-default": "nx serve nestjs-api-default",
     "nx:reset": "nx reset"
   },
   "devDependencies": {
